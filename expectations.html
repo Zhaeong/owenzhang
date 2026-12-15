@@ -16,18 +16,74 @@
       color: #222;
     }
     main { text-align: center; }
-    h1 { font-weight: 600; margin-bottom: 0.25rem; }
-    p { color: #666; margin-top: 0; }
+    h1 { font-weight: 600; margin-bottom: 1rem; }
+    ul { list-style: none; padding: 0; line-height: 2; }
+    .status { color: #999; }
+    .back { display: inline-block; margin-top: 1.5rem; color: #666; }
     a { color: #0366d6; text-decoration: none; }
     a:hover { text-decoration: underline; }
-    .back { margin-top: 1.5rem; display: inline-block; }
   </style>
 </head>
 <body>
   <main>
     <h1>Expectations</h1>
-    <p>Content coming soon.</p>
+    <ul id="entries"><li class="status">Loading…</li></ul>
     <a class="back" href="index.html">&larr; Back to home</a>
   </main>
+
+  <script>
+    // Lists the .txt files in the expectations/ folder of the GitHub repo.
+    // The repo must be public (the API is called without a token).
+    var API_URL =
+      'https://api.github.com/repos/Zhaeong/owenzhang/contents/expectations';
+
+    function formatDate(name) {
+      var m = name.match(/^(\d{4})-(\d{2})-(\d{2})$/);
+      if (!m) return name;
+      return new Date(+m[1], +m[2] - 1, +m[3]).toLocaleDateString(
+        'en-US', { year: 'numeric', month: 'long', day: 'numeric' });
+    }
+
+    function statusItem(text) {
+      var li = document.createElement('li');
+      li.className = 'status';
+      li.textContent = text;
+      return li;
+    }
+
+    fetch(API_URL)
+      .then(function (r) {
+        if (!r.ok) throw new Error('HTTP ' + r.status);
+        return r.json();
+      })
+      .then(function (files) {
+        return files
+          .filter(function (f) { return f.name.endsWith('.txt'); })
+          .map(function (f) { return f.name.replace(/\.txt$/, ''); })
+          .sort()      // chronological by filename
+          .reverse();  // newest first
+      })
+      .then(function (names) {
+        var ul = document.getElementById('entries');
+        ul.textContent = '';
+        if (names.length === 0) {
+          ul.appendChild(statusItem('No entries yet.'));
+          return;
+        }
+        names.forEach(function (name) {
+          var a = document.createElement('a');
+          a.href = 'entry.html?date=' + encodeURIComponent(name);
+          a.textContent = formatDate(name);
+          var li = document.createElement('li');
+          li.appendChild(a);
+          ul.appendChild(li);
+        });
+      })
+      .catch(function () {
+        var ul = document.getElementById('entries');
+        ul.textContent = '';
+        ul.appendChild(statusItem('Could not load entries.'));
+      });
+  </script>
 </body>
 </html>
