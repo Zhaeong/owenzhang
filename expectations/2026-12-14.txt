@@ -1,0 +1,13 @@
+-Release went smooth, but a nagging issue out of my control, I think I should be good. My boss wasn't aware and me to do more work, but I’m off, even today was extra, I think should be more assertive. What do I gain right? I guess nagging feeling of being depend on the job, and wanting to please
+-The 20k was given, it took longer than I expected but there was a good deal when opening a new bank profile. I should think of doing that, all it takes is to switch my direct deposit but seems like annoying hassle to have all these accounts
+-Started with Maid in Canada, did a small implementation of fade in, and then asked AI to apply image texture, because I couldn’t be bothered. Kind of disheartening, my implementation is slow comparatively, but I don’t just want to ask AI to do it all, I think it blunts my overall understanding of the architecture, and would run into problems in the future. But maybe I’m being naive, it could probably solve those issues. Plus all code at work in done via AI anymore, I just feel like I should care more about this stuff
+-I hope to get some momentum on this project, it would be good to get something out, where I understand most of it. Get used to this new development process
+-Vibe coded basic webpage for myself: https://zhaeong.github.io/owenzhang/index.html
+-I’m using not even the gets model (GLM-5.3) and it’s already doing everything I could want. Maybe I was very lucky to have been employed with this for as long as I have doing subpar work like this. But then again when comparing to my work peers it seemed like I was doing above average work, so how unproductive is everyone usually even.
+-Gym was crowded, wanted to do bench today since I’m starving tmr
+
+
+-Expect tomorrow to be annoying since I’m fasting, in the morning I also have an appointment with an internal medicine specialist so can’t sleep in.
+-Also have to do the monthly finance calculation, big drop in everything since last month, if it can be above 1.4 I’ll be happy
+-I plan to eat the protein oatmeal tomorrow morning, and then do bench, then I should be good for the rest of the day.
+-I want to get more done in MiC, maybe have the first interaction set up, crosshair execution style, old lady brains exploded. Not sure if I should implement a text engine or just hand draw all the interstitial screens, I think text engine still makes sense just to have the text animating
