@@ -1,0 +1,10 @@
+-Got tooth guard, think my dentist is kind of a dick, the pee trek was more annoying than I expected.
+-Collecting my stool sample was very uncomfortable, the poo nugget had a melting chocolate consistency and it was hard to scoop into the very small tube they gave me. Why is the pee jub’s opening so big and the poo receptacle so small? I feel bad for the people having to take the sample out for lab analysis
+-I made more progress on text engine, had the x,y coords for the images based on border thickness up and running, was more brainpower than I was expecting, but I am also out of shape (for a big man)
+-Later saw the new Brad Bird movie Ray Gunn, unfortunate name but was an enjoyable experience, the alien are second class citizen felt kind of dated, and the hamfisted AI will never replace human artists was pretty trite, the visuals were very nice, but everything else was formulaic and predictable, but hey it is a kids movie after all.
+-Was able to do 16, 12, 13 on the benchpress at 70 pound dumbbells, I think that’s my record so far
+-Kind of got a mini claude code running with local model via opencode for the demo, I think that’ll be the extent of my work on that for now.
+---
+-Expect to get some text rendering on screen tomorrow hopefully, assign text string and x y coord, have it display
+-Maybe get some pizza, I wasn’t able to today, mostly just ate the bean soup, maybe eat more of that
+-Pullup jefferson day, might watch the indian epic movie, or the romanian golden age movie
