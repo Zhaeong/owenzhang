@@ -1,0 +1,11 @@
+-If you use AI to make visual art you're probably creating slop, but as an artist, if you're complaining about AI making art, your human art is also probably slop. See Sturgeon’s law. 
+-Was unable to get that posted on reddit since unpopularopinion sub bans any mention of AI, sucks.
+-Font engine progress, need top pad and side pad separately now that I think of it.
+-A bit more progress
+-No pizza today, Cdy decided to cook macaroni and cheese, which was pretty good, probably similar health levels as pizza though.
+-Watched Ramayana, which kept my attention for the 3hr30min runtime, I didn’t know it was such a pivotal story for Indians, Diwali being tied to a story beat. Without the historical story significance it was a pretty forgettable albeit entertaining action film with kind of nonsensical plot, and way more style than substance. It really looks like an AI movie. Which is a diss for the movie, but a complement to AI progress
+---
+-Going to Mom’s tomorrow for a holiday get together, I didn’t get her anything because I’m expecting to get her a washer soon. I hate this holiday pretense of gift-giving culture anyways. I kind of hate gift giving in general. Don’t really even like getting gifts that much.
+-Hope to get the side padding added to text engine, and then with the white pixel alpha elimination it should be complete. Might add a scroll effect.
+-Gym might be hard tomorrow, we’ll see
+-OpenAI solved BSD, another millennium problem, wild that it’s not really a big news item anymore. My AI timelines were just that if one was solved this year it would indicate substantial acceleration, and maybe the hype is warranted. I think I’ve updated to believing some of the hype now, physical AI seems far away. I still am of the accelerationist camp, although I wouldn't be opposed to stricter monitoring.
