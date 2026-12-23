@@ -1,0 +1,10 @@
+-Got the cursor going on now, shitty small maple leaf, too small for it unfortunately
+-Also moved money into wealthsimple for their 5% interest rate, but fucked up on the movement from scotiabank to wealthsimple, opened up a fee chequing account instead of one that’s able to have fee waived if deposited 3k, so would have to either pay $4 x 3 or incur a $20 account closure fee.
+-Badiali’s was disappointing, I don’t think it’s as good as North of Brooklynn, maybe it’s the mirvish location. The margarita was still decent.
+-Did 16, 12, 12, a bit lower than before
+-Dune 3 was pretty fun to watch, very intense and visually very nice, I liked the dark shadowing meetup with the spec ops on roof, I was thinking that again it’s wayy to dark, but I remembered that there was supposed to be a nuke explosion soon, and it delivered in lulling your eyes in darkness then a sudden shock of brightness. Overall it was enjoyable, although I still fail to see how Dune is a cautionary tale against charismatic dictators
+---
+-Plan to get a 2gd2go item tomorrow 2-4pm, not much else planned
+-Pickleball in the evening
+-I think get the level transitions going in the game, an individual file per level makes sense I think.
+-Asked GLM5.3 to find a bug in the code, and it was able to track down a timing bug related to the way wasm calls the canvas which is different from the native code. Powerful tool, I think it’s good enough for most of my needs already. Selfishly I wish we can pause at this level so I am still relevant, but I think the benefits of continual improvement will be substantial in the future
